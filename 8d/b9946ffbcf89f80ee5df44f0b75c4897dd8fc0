@@ -1,0 +1,40 @@
+go.mod
+  s_0e01ea76eb5e6a::t_cd50acb86418b3 6
+specs/tla/ApprovalQuorum.tla
+  s_0e01ea76eb5e6a::t_81afc7c9031344 1-5,18-25,27-39,41-53
+  s_0e01ea76eb5e6a::t_42ba91cd86c1a4 6-17,26,40
+docstore_test.go
+  s_0e01ea76eb5e6a::t_5edd99b4f39e61 157-172
+docstore.go
+  s_0e01ea76eb5e6a::t_5edd99b4f39e61 57-58
+README.md
+  s_0e01ea76eb5e6a::t_b597a50143a24b 11,14-15
+specs/tla/ApprovalQuorum.cfg
+  s_0e01ea76eb5e6a::t_81afc7c9031344 1-4
+model_test.go
+  s_0e01ea76eb5e6a::t_b597a50143a24b 270-272,274-284,294-301,405-408,410-418
+  s_0e01ea76eb5e6a::t_d92588fd31b725 5,174-176,400,433,455
+  s_0e01ea76eb5e6a::t_b4d6664a40c60a 273,324-335,338-362,364-370,373-377,379-381,409
+  s_0e01ea76eb5e6a::t_344652f9ec3d7e 307-323,336-337,363,371-372,378,382-383,448,452-454,467-469,493-527,529
+  s_0e01ea76eb5e6a::t_b93337f9aa1f07 103-153
+  s_0e01ea76eb5e6a::t_64143c9a20cc87 1-4,6-102,154-173,177-179,194-269,285-293,302-306,384-399,401-404,419-420,426-432,434-435,440-441,443-447,460-461,463-466,470-487,528,530-531
+  s_0e01ea76eb5e6a::t_87feb41b9dc441 180-193,421-425,436-439,442,449-451,456-459,462,488-492
+go.sum
+  s_0e01ea76eb5e6a::t_4140b046e1824c 56-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8db9946ffbcf89f80ee5df44f0b75c4897dd8fc0",
+  "prompts": {},
+  "sessions": {
+    "s_0e01ea76eb5e6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cc00-f434-7611-b992-1056c015c72b",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Fernando Camargo <camargodelbuono@gmail.com>"
+    }
+  }
+}
