@@ -3,7 +3,7 @@ module github.com/everything-dies/mtc-approvals
 go 1.27.5
 
 require (
-	github.com/everything-dies/mechanization-takes-command v0.10.0
+	github.com/everything-dies/mechanization-takes-command v0.15.0
 	github.com/jackc/pgx/v5 v5.13.0
 )
 

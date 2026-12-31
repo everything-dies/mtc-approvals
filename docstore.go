@@ -54,8 +54,8 @@ func (DocumentStore) ListPolicies(tx platform.ReadTx) ([]Policy, error) {
 
 // OpenChain persists a newly opened approval chain with platform.Absent so duplicate run IDs fail closed.
 func (DocumentStore) OpenChain(tx platform.Tx, state ChainState) error {
-	if state.RunID == "" {
-		return fmt.Errorf("run ID required")
+	if state.RunID == "" || state.Status != "pending" || state.CurrentStage != 0 || len(state.Votes) != 0 {
+		return fmt.Errorf("invalid new chain")
 	}
 	if err := state.Spec.Validate(); err != nil {
 		return err

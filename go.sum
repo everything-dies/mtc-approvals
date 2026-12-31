@@ -53,8 +53,8 @@ github.com/dustin/go-humanize v1.1.0 h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2
 github.com/dustin/go-humanize v1.1.0/go.mod h1:hc1CvRkJMsgxqjmjMQF3QNRAZBwY8AXBAzKYoSX9sFI=
 github.com/ebitengine/purego v0.10.1 h1:dewVBCBT2GaMu1SrNTYxQhgQBethzfhiwvZiLGP/qyY=
 github.com/ebitengine/purego v0.10.1/go.mod h1:iIjxzd6CiRiOG0UyXP+V1+jWqUXVjPKLAI0mRfJZTmQ=
-github.com/everything-dies/mechanization-takes-command v0.10.0 h1:UXv2BUvokyxs1sJjc1OswVNAgvWHooukmkBz1OFQOyA=
-github.com/everything-dies/mechanization-takes-command v0.10.0/go.mod h1:y50j1D73VYabVEtRWFLaWhVyfLRL/RG/dDnT1x7AE5g=
+github.com/everything-dies/mechanization-takes-command v0.15.0 h1:7l9oP5UlS2gud3h4L6+2YbS4eb7Rbv5YI0nOmgtjGaM=
+github.com/everything-dies/mechanization-takes-command v0.15.0/go.mod h1:3u//OmJ3vuhD6sbl8WZT/FsRIM2tfJHfSCRVeA4qGUo=
 github.com/failsafe-go/failsafe-go v0.9.8 h1:NzahTEc+vg6FqCJV0Sy9mgwcaCemB81c8iSHWTF/urU=
 github.com/failsafe-go/failsafe-go v0.9.8/go.mod h1:wMKUFRbxxjWwvwhJttSiim9BaQssrlZV4lk0IwPkwUc=
 github.com/felixge/httpsnoop v1.1.0 h1:3YtUj32ZZkqZtt3sZZsClsymw/QDuVfpNhoA31zeORc=

@@ -154,3 +154,19 @@ func TestDocumentStoreInsidePlatformTx(t *testing.T) {
 		t.Fatalf("get chain: %+v err=%v", got, err)
 	}
 }
+
+func TestDocumentStoreRejectsProgressedChain(t *testing.T) {
+	store := DocumentStore{}
+	initial := quorumChain(t, "run")
+	for _, mutate := range []func(*ChainState){
+		func(s *ChainState) { s.Status = "approved" },
+		func(s *ChainState) { s.CurrentStage = 1 },
+		func(s *ChainState) { s.Votes = []Vote{{ActorPrincipal: "a"}} },
+	} {
+		state := initial
+		mutate(&state)
+		if err := store.OpenChain(newMemTx(), state); err == nil {
+			t.Fatalf("accepted progressed chain: %+v", state)
+		}
+	}
+}

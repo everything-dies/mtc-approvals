@@ -8,6 +8,8 @@ Policies are JSON-configurable: `when` contains field/operator/value conditions 
 
 The embedded goose migrations create PostgreSQL 17 tables with forced tenant row-level security using the core migration's `public.tenant_table`. Apply core migrations first. `Store` takes a caller-managed `pgx.Tx` scoped to exactly one tenant with `SELECT set_config('app.tenant', $1, true)`; commit only if every operation succeeds, and roll back on error. Never use a superuser or bypass-RLS role for application transactions.
 
-The core `platform.Tx` exposes document operations only, not SQL or its underlying transaction. Consequently this relational store cannot accept `env.Tx`, or share its atomic transaction, in core v0.10.0. Integration into a contract requires an upstream transaction API that exposes an appropriate relational interface; opening a separate transaction is not atomic with `env.Tx`.
+The core `platform.Tx` exposes document operations only, not SQL or its underlying transaction. Consequently this relational store cannot accept `env.Tx`, or share its atomic transaction, in core v0.15.0. Integration into a contract requires an upstream transaction API that exposes an appropriate relational interface; opening a separate transaction is not atomic with `env.Tx`.
 
 Integration tests use `platform/storetest`, which starts PostgreSQL with containers or uses `STORETEST_DATABASE_URL` with a privileged test server.
+
+The bounded two-stage quorum model is in `specs/tla/ApprovalQuorum.tla`; `model_test.go` checks its reachable states and validates document and PostgreSQL traces. PostgreSQL trace tests require `STORETEST_DATABASE_URL`.
