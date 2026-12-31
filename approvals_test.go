@@ -11,6 +11,9 @@ import (
 func stage(name, role string, n int) StageSpec {
 	return StageSpec{Name: name, Required: n, AllowedRoles: []string{role}}
 }
+func ruleIdentity(user string) platform.Identity {
+	return platform.Identity{UserID: user, Roles: []string{"reviewer"}}
+}
 func TestPolicyResolution(t *testing.T) {
 	policies := []Policy{
 		{ID: "high", Enabled: true, Priority: 3, When: []Condition{{"amount", ">=", 50000}}, Chain: ChainSpec{Stages: []StageSpec{stage("accounts", "accountant", 2), stage("manager", "manager", 1), stage("chief", "chief", 1)}}},
